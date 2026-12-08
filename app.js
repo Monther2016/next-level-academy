@@ -1922,7 +1922,7 @@ function seedDemo() {
   const rnd = () => { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed / 0x7fffffff; };
   const pick = (arr) => arr[Math.floor(rnd() * arr.length)];
   DB = blankDB();
-  DB.settings.teacher = 'مستر محمد رمضان';
+  DB.settings.teacher = 'مستر أحمد علي';
   DB.settings.brand = 'Next Level Academy';
   DB.settings.phone = '01091195235';
   DB.settings.term = 'الترم الأول';
@@ -2280,4 +2280,4 @@ async function decryptImport(pin) {
     const text = await decryptStr(key, obj.iv, obj.ct);
     return JSON.parse(text);
   } catch (e) { return null; }
-    }
+                                                   }
